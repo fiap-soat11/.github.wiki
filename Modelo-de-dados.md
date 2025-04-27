@@ -44,7 +44,7 @@
 ### 5. **Pedido**
 | Campo | Tipo | Descrição |
 |:---|:---|:---|
-| id_pedido | CHAR(11) | Identificador único do pedido (chave primária). |
+| id_pedido | INT | Identificador único do pedido (chave primária). |
 | cpf | CHAR(11) | CPF do cliente que fez o pedido. |
 | id_status_atual | INT | Status atual do pedido. |
 | valor_total | DECIMAL(10,2) | Valor total do pedido. |
@@ -56,7 +56,7 @@
 | Campo | Tipo | Descrição |
 |:---|:---|:---|
 | id_produto_pedido | INT | Identificador único do item no pedido (chave primária). |
-| id_pedido | CHAR(11) | Pedido ao qual o produto pertence. |
+| id_pedido | INT | Pedido ao qual o produto pertence. |
 | id_produto | INT | Produto selecionado no pedido. |
 | quantidade | INT | Quantidade do produto no pedido. |
 | observacao | VARCHAR(200) | Observações específicas para o produto (ex.: "sem cebola"). |
@@ -89,7 +89,7 @@
 | Campo | Tipo | Descrição |
 |:---|:---|:---|
 | id_preparo | INT | Identificador do preparo (chave primária). |
-| id_produto | INT | Produto que está sendo preparado. |
+| id_preparo | INT | Pedido que está sendo preparado. |
 | status | INT | Status atual do preparo (relacionado à tabela Status). |
 | data_status | DATETIME | Data e hora em que o status foi registrado. |
 
@@ -178,8 +178,9 @@ Removendo as tabelas de status, e alterando a tabela preparo e pagamento da segu
 | Campo | Tipo | Descrição |
 |:---|:---|:---|
 | id_pagamento | INT | Identificador do pagamento (chave primária). |
-| id_pedido | CHAR(11) | Pedido relacionado ao pagamento. |
+| id_pedido | INT | Pedido relacionado ao pagamento. |
 | id_forma_pagamento | INT | Forma de pagamento escolhida. |
 | valor_pago | DECIMAL(10,2) | Valor efetivamente pago. |
 | data_pagamento | DATETIME | Data e hora do pagamento. |
 | status_pagamento| ENUM('Pago', 'Pendente', 'Falha') | Status atual do pagamento |
+
