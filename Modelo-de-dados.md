@@ -89,7 +89,7 @@
 | Campo | Tipo | Descrição |
 |:---|:---|:---|
 | id_preparo | INT | Identificador do preparo (chave primária). |
-| id_preparo | INT | Pedido que está sendo preparado. |
+| id_pedido | INT | Pedido que está sendo preparado. |
 | status | INT | Status atual do preparo (relacionado à tabela Status). |
 | data_status | DATETIME | Data e hora em que o status foi registrado. |
 
