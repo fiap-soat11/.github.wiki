@@ -101,6 +101,7 @@
 | id_forma_pagamento | INT | Identificador da forma de pagamento (chave primária). |
 | nome | VARCHAR(50) | Nome da forma de pagamento (ex.: "Cartão de Crédito", "Dinheiro"). |
 | descricao | VARCHAR(200) | Detalhes adicionais sobre a forma de pagamento. |
+| ativo | TINYINT(1) | 1 para ativo e 0 para inativo. |
 
 ---
 
