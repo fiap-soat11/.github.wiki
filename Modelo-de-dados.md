@@ -145,7 +145,7 @@ Tudo começa quando um **Cliente** faz um pedido na lanchonete.
    - Qual foi o pedido pago.
    - Qual a forma de pagamento escolhida (no nosso caso Mercado pago, da tabela **Forma_pagamento**).
    - Valor pago e data do pagamento.
-   - Status do pagamento (ex.: "Aguardando Pagamento" ou "Pago" ou "Pagamento Negado", da tabela **Status_Pagamento**).
+   - Status do pagamento (ex.: "Aguardando pagamento" ou "Pagamento aprovado" ou "Pagamento nao aprovado", da tabela **Status_Pagamento**).
 
 5. **Preparo dos Produtos**  
    A cozinha inicia o preparo dos produtos. Cada etapa do preparo é monitorada na tabela **Preparo**, que cria um registro para cada mudança de status da tabela **Status_Pedido** (Recebido, Em preparação, Pronto, Finalizado) e a data/hora da criação do status.
