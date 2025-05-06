@@ -52,7 +52,7 @@
 
 ---
 
-### 6. **Produto_Pedido**
+### 6. **Pedido_Produto**
 | Campo | Tipo | Descrição |
 |:---|:---|:---|
 | id_produto_pedido | INT | Identificador único do item no pedido (chave primária). |
@@ -75,7 +75,7 @@
 
 ---
 
-### 8. **Ingrediente_Produto**
+### 8. **Produto_Ingrediente**
 | Campo | Tipo | Descrição |
 |:---|:---|:---|
 | id_ingrediente_produto | INT | Identificador da relação ingrediente-produto (chave primária). |
