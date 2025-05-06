@@ -24,7 +24,7 @@
 
 * **Sobremesa**: Sorvete, Bolo, Torta, Pudim e doces diversos.
 
-## ** Telas**:
+###** Telas**:
 * Painel de acompanhamento de pedidos: Painel onde o cliente consegue acompanhar a evolução do pedido e ser notificado para retirada do pedido.
 * Sistema de gerenciamento de pedidos: Sistema onde a cozinha recebe os pedidos e realiza as atualizações quanto a evolução do pedido.
 * Totem: Sistema onde o cliente se identifica, seleciona os produtos do pedido e realiza o pagamento.
